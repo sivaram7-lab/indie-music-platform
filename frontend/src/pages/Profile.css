@@ -1,0 +1,12 @@
+.profile-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    color: white;
+}
+
+.track-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
